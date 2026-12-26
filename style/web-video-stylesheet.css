@@ -52,7 +52,7 @@
         }
         .firstcontent{
             min-height: 340px;
-            background-image: url("books,computer img2.jpg");
+            background-image: url("images/books,computer img2.jpg");
             background-size: cover;
             background-position: center;
             display: flex;
